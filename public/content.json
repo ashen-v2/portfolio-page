@@ -47,6 +47,12 @@
       "file": "aws_ccp.png"
     },
     {
+      "title": "AWS Certified AI Practitioner",
+      "issuer": "Amazon Web Services",
+      "when": "Issued Dec 2026 · Valid through Dec 2029",
+      "file": "aws_aip.png"
+    },
+    {
       "title": "Terraform: The Complete Training by Pearson",
       "issuer": "Linkdin",
       "when": "Issued Oct 2026",
